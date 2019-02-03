@@ -6,23 +6,6 @@ Welcome to the java-services-sample wiki!
 
 # Outils
 
-## Gestion des sources
-### Github
-
-### SourceTree
-
-### TurtoiseGit
-
-## Environnement de développement
-### Eclipse
-### Tomcat
-### Maven
-### Les bibliothèques
-#### Log4j
-
-## Outils de tests
-### Postman
-
-## 
+[Les outils](https://github.com/Arcocalio/java-services-sample/wiki/Outils)
 
 # Bibliothèques
