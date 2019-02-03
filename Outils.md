@@ -1,4 +1,4 @@
-Pour tous les logiciels à télécharger et à installer, pensez à créer un dossier dans lequel tout va être enregistrer (pour une meilleure organisation).
+Pour tous les logiciels à télécharger et à installer, pensez à créer un dossier dans lequel tout va être enregistré (pour une meilleure organisation).
 _Par exemple C:/Users/XXXX/Stage/ _
 
 # Gestion des sources
