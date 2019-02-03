@@ -1,11 +1,14 @@
 Welcome to the java-services-sample wiki!
 
+# Fonctionnel du projet
+
+Quel souhaitons nous créer ? [ici]()
+
 # Planning
 
-[Planning de la semaine](https://github.com/Arcocalio/java-services-sample/wiki/Planning-de-la-semaine)
+Les objectifs journaliers : [ici](https://github.com/Arcocalio/java-services-sample/wiki/Planning-de-la-semaine)
 
 # Outils
 
-[Les outils](https://github.com/Arcocalio/java-services-sample/wiki/Outils)
+Les outils à utiliser : [ici](https://github.com/Arcocalio/java-services-sample/wiki/Outils)
 
-# Bibliothèques
