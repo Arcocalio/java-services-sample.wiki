@@ -46,7 +46,7 @@ TODO : Brève explication de Tomcat
 ## Maven
 A installer dans C:/Users/XXXX/Stage/tools/Maven
 
-Téléchargement : [ici](https://tortoisegit.org/)
+Téléchargement : [ici](http://apache.mirrors.ovh.net/ftp.apache.org/dist/maven/maven-3/3.6.0/source/apache-maven-3.6.0-src.zip)
 
 Ce logiciel, permettra, en fin du stage, de préparer le livrable à installer (et bien d'autres choses, mais on se contentera d'une utilisation simple).
 
