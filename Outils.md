@@ -1,37 +1,59 @@
 Pour tous les logiciels à télécharger et à installer, pensez à créer un dossier dans lequel tout va être enregistrer (pour une meilleure organisation).
 _Par exemple C:/Users/XXXX/Stage/ _
-Une fois cette destination prête, on l'appellera 
 
 # Gestion des sources
 ## Github
 Vous êtes actuellement sur Github. Cette plateforme héberge le projet et son wiki. Il est possible de récupérer les sources et d'envoyer vos modifications.
 
 ## SourceTree
+A installer dans Program Files
+
 Téléchargement : [ici](https://www.sourcetreeapp.com/)
 
 Il est nécessaire de créer un compte Atlassian pour pouvoir l'utiliser. Il est 100% gratuit et permettra d'avoir un visuel pour l'exploitation des sources.
 
+TODO : Expliquer comment récupérer les sources
+
 ## TurtoiseGit
-Téléchargement : [ici](https://tortoisegit.org/)
+A installer dans Program Files
+
+Téléchargement : [ici](https://tortoisegit.org/) (il n 'est pas nécessaire de le télécharger dès le premier jour)
 
 Moins visuel que SourceTree mais plus complet, il nous permettra (si jamais) de faire plus facilement des modifications et retour arrière.
 
 # Environnement de développement
 ## Java
+A installer dans C:/Users/XXXX/Stage/tools/Java
+
 Téléchargement : [ici](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html)
 
-Merci de bien récupérer la même version que le projet !
+Merci de bien récupérer la même version que le projet ! Nous partons sur une JDK11
 
 Il vous faudra créer une variable d'environnement JAVA_HOME : [ici](https://www.mkyong.com/java/how-to-set-java_home-on-windows-10/)
 
 ## Eclipse
+A installer dans C:/Users/XXXX/Stage/tools/Eclipse
+
 Téléchargement : [ici](https://www.eclipse.org/downloads/packages/release/photon/r)
 
 ## Tomcat
+A installer dans C:/Users/XXXX/Stage/tools/Tomcat
+
 Téléchargement : [ici](https://tortoisegit.org/)
 
+TODO : Brève explication de Tomcat
+
 ## Maven
+A installer dans C:/Users/XXXX/Stage/tools/Maven
+
 Téléchargement : [ici](https://tortoisegit.org/)
+
+Ce logiciel, permettra, en fin du stage, de préparer le livrable à installer (et bien d'autres choses, mais on se contentera d'une utilisation simple).
+
+Merci de créer la variable d'environnement associée : [ici](https://www.mkyong.com/maven/how-to-install-maven-in-windows/)
+NOTE : ne pas re-télécharger le maven de l'explication ci-dessus mais créer la variable d'environnement en fonction du maven que nous venons de télécharger !
+
+TODO : paramétrage dans Eclipse
 
 ## Les bibliothèques
 
@@ -46,3 +68,5 @@ Documentation explicative : [ici](https://www.jmdoudoux.fr/java/dej/chap-logging
 
 # Outils de tests
 ## Postman
+
+Téléchargement : [ici](https://www.getpostman.com/downloads/)
