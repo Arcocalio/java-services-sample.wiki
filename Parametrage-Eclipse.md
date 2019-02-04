@@ -1,9 +1,14 @@
 # Workspace
 
 # Tomcat
+## Paramétrage de base
 Dans Eclipse : window/preferences/server/Runtime Environnement
 Ajouter un tomcatv8.0 et parcourir les dossiers pour retrouver le tomcat téléchargé.
 Tout en sélectionnant la version de java précédemment mise en place (jdk1.8).
+
+## Création du serveur
+Dans l'onglet "Serveur" d'Eclipse, ajouter un nouveau serveur.
+(basique : juste faire ajouter serveur, choisir le paramétrage déjà préparé et ok :) )
 
 # Maven
 
