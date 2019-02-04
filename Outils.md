@@ -41,7 +41,7 @@ Paramétrage d'Eclipse : [ici](https://github.com/Arcocalio/java-services-sample
 ## Tomcat
 A installer dans C:/Users/XXXX/Stage/tools/Tomcat
 
-Téléchargement : [ici](https://www-eu.apache.org/dist/tomcat/tomcat-8/v8.5.37/bin/apache-tomcat-8.5.37.zip)
+Téléchargement : [ici](http://apache.mediamirrors.org/tomcat/tomcat-7/v7.0.92/bin/apache-tomcat-7.0.92.zip)
 
 Tomcat est une sorte d'hébergeur. Il va accueillir notre application, la déployer et l'exposer.
 
