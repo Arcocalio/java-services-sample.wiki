@@ -33,15 +33,15 @@ Il vous faudra créer une variable d'environnement JAVA_HOME : [ici](https://www
 
 ## Eclipse
 A installer dans C:/Users/XXXX/Stage/tools/Eclipse
-
+Nous partons sur un Eclipse Mars.
 Téléchargement : [ici](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/2/eclipse-jee-mars-2-win32-x86_64.zip)
 
 ## Tomcat
 A installer dans C:/Users/XXXX/Stage/tools/Tomcat
 
-Téléchargement : [ici](https://tortoisegit.org/)
+Téléchargement : [ici](https://www-eu.apache.org/dist/tomcat/tomcat-8/v8.5.37/bin/apache-tomcat-8.5.37.zip)
 
-TODO : Brève explication de Tomcat
+Tomcat est une sorte d'hébergeur. Il va accueillir notre application, la déployer et l'exposer.
 
 ## Maven
 A installer dans C:/Users/XXXX/Stage/tools/Maven
