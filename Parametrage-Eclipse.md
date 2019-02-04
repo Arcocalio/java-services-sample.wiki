@@ -1,5 +1,11 @@
 # Workspace
 
 # Tomcat
+Dans Eclipse : window/preferences/server/Runtime Environnement
+Ajouter un tomcatv8.0 et parcourir les dossiers pour retrouver le tomcat téléchargé.
+Tout en sélectionnant la version de java précédemment mise en place (jdk1.8).
 
 # Maven
+
+Dans Eclipse : window/preferences/Maven/Installations ajouter le Maven téléchargé et cocher la case pour l'utiliser.
+Appliquer le changement.
