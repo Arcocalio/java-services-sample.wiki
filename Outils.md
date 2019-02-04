@@ -36,6 +36,8 @@ A installer dans C:/Users/XXXX/Stage/tools/Eclipse
 Nous partons sur un Eclipse Mars.
 Téléchargement : [ici](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/2/eclipse-jee-mars-2-win32-x86_64.zip)
 
+Paramétrage d'Eclipse : [ici](https://github.com/Arcocalio/java-services-sample/wiki/Parametrage-Eclipse)
+
 ## Tomcat
 A installer dans C:/Users/XXXX/Stage/tools/Tomcat
 
