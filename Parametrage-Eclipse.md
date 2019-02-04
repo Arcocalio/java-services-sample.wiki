@@ -14,3 +14,8 @@ Dans l'onglet "Serveur" d'Eclipse, ajouter un nouveau serveur.
 
 Dans Eclipse : window/preferences/Maven/Installations ajouter le Maven téléchargé et cocher la case pour l'utiliser.
 Appliquer le changement.
+
+# Tester l'environnement
+
+Dans l'onglet Server du Tomcat, ajouter la webapp volleyback.
+Lancer le serveur tomcat et tester l'url suivante : http://localhost:8080/volleyback/
