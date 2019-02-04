@@ -8,6 +8,8 @@ L'objectif du programme est de créer un webservice (back-office) Java pour êtr
 
 # Le programme
 
+Nous disposons d'un petit programme Java, développé en Swing. Ce logiciel permet de saisir des adhérents à un club de Volley.
+Pour l'heure, aucune donnée n'est persistée (que cela soit via une base de données ou un fichier lambda).
 
 # L'intérêt ?
 
