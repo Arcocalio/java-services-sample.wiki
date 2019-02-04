@@ -25,16 +25,16 @@ Moins visuel que SourceTree mais plus complet, il nous permettra (si jamais) de 
 ## Java
 A installer dans C:/Users/XXXX/Stage/tools/Java
 
-Téléchargement : [ici](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html)
+Téléchargement : [ici](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-Merci de bien récupérer la même version que le projet ! Nous partons sur une JDK11
+Merci de bien récupérer la même version que le projet ! Nous partons sur une JDK1.8
 
 Il vous faudra créer une variable d'environnement JAVA_HOME : [ici](https://www.mkyong.com/java/how-to-set-java_home-on-windows-10/)
 
 ## Eclipse
 A installer dans C:/Users/XXXX/Stage/tools/Eclipse
 
-Téléchargement : [ici](https://www.eclipse.org/downloads/packages/release/photon/r)
+Téléchargement : [ici](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/2/eclipse-jee-mars-2-win32-x86_64.zip)
 
 ## Tomcat
 A installer dans C:/Users/XXXX/Stage/tools/Tomcat
