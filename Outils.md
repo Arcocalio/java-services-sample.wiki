@@ -47,6 +47,7 @@ Tomcat est une sorte d'hébergeur. Il va accueillir notre application, la déplo
 A installer dans C:/Users/XXXX/Stage/tools/Maven
 
 Téléchargement : [ici](http://apache.mirrors.ovh.net/ftp.apache.org/dist/maven/maven-3/3.6.0/binaries/apache-maven-3.6.0-bin.zip)
+Nous partons sur un maven 3.6.0.
 
 Ce logiciel, permettra, en fin du stage, de préparer le livrable à installer (et bien d'autres choses, mais on se contentera d'une utilisation simple).
 
