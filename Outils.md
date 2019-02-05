@@ -57,8 +57,6 @@ Ce logiciel, permettra, en fin du stage, de préparer le livrable à installer (
 Merci de créer la variable d'environnement associée : [ici](https://www.mkyong.com/maven/how-to-install-maven-in-windows/)
 NOTE : ne pas re-télécharger le maven de l'explication ci-dessus mais créer la variable d'environnement en fonction du maven que nous venons de télécharger !
 
-TODO : paramétrage dans Eclipse
-
 ## Les bibliothèques
 
 ### Log4j
