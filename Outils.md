@@ -52,7 +52,7 @@ A installer dans C:/Users/XXXX/Stage/tools/Maven
 Téléchargement : [ici](http://apache.mirrors.ovh.net/ftp.apache.org/dist/maven/maven-3/3.6.0/binaries/apache-maven-3.6.0-bin.zip)
 Nous partons sur un maven 3.6.0.
 
-Ce logiciel, permettra, en fin du stage, de préparer le livrable à installer (et bien d'autres choses, mais on se contentera d'une utilisation simple).
+Ce logiciel permet de récupérer automatiquement les bibliothèques nécessaires au projet et, en fin du stage, de préparer le livrable à installer (et bien d'autres choses, mais on se contentera d'une utilisation simple).
 
 Merci de créer la variable d'environnement associée : [ici](https://www.mkyong.com/maven/how-to-install-maven-in-windows/)
 NOTE : ne pas re-télécharger le maven de l'explication ci-dessus mais créer la variable d'environnement en fonction du maven que nous venons de télécharger !
@@ -67,6 +67,8 @@ C'est une alternative propre des fameux "System.out.println("")" que font les d�
 Site officiel : [ici](https://logging.apache.org/log4j/2.x/)
 
 Documentation explicative : [ici](https://www.jmdoudoux.fr/java/dej/chap-logging.htm)
+
+Cette bibliothèque s'installe automatiquement grâce à Maven.
 
 # Outils de tests
 ## Postman
