@@ -2,12 +2,13 @@
 ## Jour 1 – Arrivée
 
 ### La journée :
-Prise de connaissance 
--	des outils utilisés et leur utilité (git, tomcat, maven)
--	du fonctionnel de l’application
+- 	Mise en place de l'environnement de developpement
+-	prise de connaissance des outils utilisés et leur utilité (git, tomcat, maven)
+-	prise de connaissance du fonctionnel de l’application
 Récupération du squelette de projet (front et back)
 ### Point de fin de journée : 
-Précisions fonctionnelles et techniques. 
+Précisions fonctionnelles et techniques.
+Finalisation de l'environnement de developpement. 
 ### Anticipation sur le jour 2 : 
 le debugage et l’utilisation du webservice. 
 Présentation du code approfondi.
