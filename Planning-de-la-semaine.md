@@ -27,7 +27,7 @@ Explications des tâches.
 ## Jour 3 – Développement du back
 
 ### La journée :
-Finir le back : sauvegarde des modifications (ajout, suppression, modification)
+Finir le back : persistance des données (ajout, suppression, modification) en mode simplifié (fichier texte ?)
 Déployer le war à la main et lancer le tomcat hors Eclipse (vérifier que la sauvegarde du fichier se fait bien, même une fois déployé hors environnement de dev).
 ### Point de fin de journée : 
 Intérêt de Maven. Légère introduction à Jenkins.
