@@ -1,4 +1,4 @@
-# Formation d'une journée
+# Planning pour formation d'une journée
 
 Le projet peut convenir pour :
 - Mise en place d'un environnement de dev Java EE
@@ -7,7 +7,9 @@ Le projet peut convenir pour :
 - Première utilisation de git
 - Première utilisation des webservices Java
 
-# Stage d'une semaine ? Niveau L2
+TODO
+
+# Planning pour un Stage d'une semaine - Niveau L2
 
 ## Jour 1 – Arrivée
 
