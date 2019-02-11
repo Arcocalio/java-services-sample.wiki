@@ -1,4 +1,11 @@
-Welcome to the java-services-sample wiki!
+Bienvenue sur le wiki de java-sevices-sample
+
+Le projet peut convenir à une formation pour :
+- Mise en place d'un environnement de dev Java EE
+- Première utilisation de Maven
+- Première utilisation de tomcat
+- Première utilisation de git
+- Première utilisation des webservices Java
 
 # Fonctionnel du projet
 
