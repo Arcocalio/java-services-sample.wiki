@@ -1,3 +1,13 @@
+# Formation d'une journée
+
+Le projet peut convenir pour :
+- Mise en place d'un environnement de dev Java EE
+- Première utilisation de Maven
+- Première utilisation de tomcat
+- Première utilisation de git
+- Première utilisation des webservices Java
+
+# Stage d'une semaine ? Niveau L2
 
 ## Jour 1 – Arrivée
 
