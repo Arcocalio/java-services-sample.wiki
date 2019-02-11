@@ -13,7 +13,7 @@ Quel souhaitons nous créer ? [ici](https://github.com/Arcocalio/java-services-s
 
 # Planning
 
-Les objectifs journaliers : [ici](https://github.com/Arcocalio/java-services-sample/wiki/Planning-de-la-semaine)
+Les objectifs journaliers : [ici](https://github.com/Arcocalio/java-services-sample/wiki/Planning)
 
 # Outils
 
