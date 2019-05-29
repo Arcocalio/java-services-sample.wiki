@@ -4,7 +4,7 @@ L'idée est de vous présenter ce que "le client souhaite".
 
 # L'objectif
 
-L'objectif du programme est de créer un webservice (back-office) Java pour être coupler à un client (front-office) déjà existant.
+L'objectif du programme est de créer un webservice (back-office) Java pour être couplé à un client (front-office) déjà existant.
 
 # Le programme
 
